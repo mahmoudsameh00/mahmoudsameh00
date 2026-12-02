@@ -25,7 +25,7 @@ I am an **AI Engineer** focused on designing and shipping **multi-agent systems*
 
 ---
 
-### 🛠️ Technical Stack (Organized by Objective)
+### 🛠️ Technical Stack 
 
 | **Objective** | **Technologies & Tools** |
 | :--- | :--- |
